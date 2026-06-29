@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>商家合作入驻</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: start center;
+      padding: 24px 0;
+      background: #f4f6f5;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+    }
+
+    .phone {
+      width: 430px;
+      min-height: 932px;
+      height: auto;
+      overflow: visible;
+      background: #fff;
+      border: 8px solid #0a0a0c;
+      border-radius: 40px;
+      box-shadow: 0 24px 70px rgba(20, 50, 32, .24);
+      position: relative;
+    }
+
+    .screen {
+      height: auto;
+      overflow: hidden;
+      border-radius: 31px;
+      background: #f6f1e9;
+      scrollbar-width: none;
+    }
+
+    .screen::-webkit-scrollbar { display: none; }
+
+    .page-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      user-select: none;
+    }
+
+    .bottom-img {
+      margin-top: -1px;
+    }
+
+    .bottom-wrap {
+      position: relative;
+    }
+
+    .pay-hotspot {
+      position: absolute;
+      left: 8%;
+      top: .6%;
+      width: 38%;
+      height: 3.1%;
+      border-radius: 8px;
+      z-index: 3;
+      display: block;
+    }
+
+    .back-hotspot {
+      position: absolute;
+      left: 18px;
+      top: 52px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      z-index: 3;
+    }
+
+    @media (max-width: 460px) {
+      body {
+        padding: 0;
+        background: #fff;
+      }
+
+      .phone {
+        width: 100vw;
+        min-height: 100vh;
+        height: auto;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      .screen { border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="phone">
+    <a class="back-hotspot" href="station-apply.html" aria-label="返回申请站长页"></a>
+    <section class="screen">
+      <img class="page-img" src="assets/merchant-apply-top.png" alt="商家合作入驻顶部">
+      <div class="bottom-wrap">
+        <img class="page-img bottom-img" src="assets/merchant-apply-bottom.png" alt="商家合作入驻表单">
+        <a class="pay-hotspot" href="station-apply.html" aria-label="支付1980元入驻"></a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
